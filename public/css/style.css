@@ -1,0 +1,69 @@
+.home-superior {
+   display: grid; 
+   justify-content: center;
+}
+
+.home-superior h1 {
+    text-align: center;
+    font-size: 300%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(27, 160, 255);
+    margin-top: 20px;
+}
+
+.home-superior p {
+    text-align: center;
+    font-size: 110%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    margin-top: 10px;
+    
+}
+
+.flex-cards {
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.card {
+    background: #eff5ff;
+    height: 200px;
+    width: 500px;
+    margin-top: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card h1{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 120%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(27, 160, 255);
+}
+
+.card p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 105%;
+    color: gray;
+    line-height: 20px;
+}
+
+
+.card a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 30px;
+}
+
+.card button {
+    height: 30px;
+    width: 150px;
+    border: none;
+    margin-left: 180px;
+    margin-top: 30px;
+    background: rgb(27, 160, 255);
+    border-radius: 5px;
+}

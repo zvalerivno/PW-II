@@ -1,0 +1,87 @@
+.box-calculos {
+    background: #eff5ff;
+    display: flex;
+    flex-direction: column;
+
+    width: 500px;
+    padding: 25px;
+    margin: 50px auto;
+
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+    gap: 20px;
+}
+
+.header-box {
+    text-align: center;
+}
+
+.header-box h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.8rem;
+    color: rgb(27, 160, 255);
+}
+
+.header-box p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 5px;
+    font-size: 1rem;
+    color: #444;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.info:hover {
+    transform: translateY(-3px);
+}
+
+.info h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+    color: rgb(27, 160, 255);
+    margin-bottom: 5px;
+}
+
+.info p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.1rem;
+    color: #222;
+    font-weight: bold;
+}
+
+.footer {
+    margin: 0 auto;
+}
+
+.footer button {
+    height: 40px;
+    width: 200px;
+    border: none;
+    margin-top: 30px;
+    background: rgb(27, 160, 255);
+    border-radius: 5px;
+}
+
+.footer a {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 60px;
+}
+
