@@ -90,7 +90,34 @@ app.get("/media", function(req,res){
 // Pagína Forma de Pagamento
 
 app.get("/pagamento", function(req,res){
-      res.render('pagamento')  
+      let valorProduto = 1599.99;
+      let formaPagamento = 2;
+      let total= valorProduto;
+      let mensagemFormaPagamento = '';
+      let mensagem = '';
+
+      if (formaPagamento === 1) {
+            mensagemFormaPagamento = '1 - À Vista em Dinheiro ou Pix';
+            total = valorProduto - (valorProduto * 0.15);
+            mensagem = 'recebeu 15% de desconto';
+
+      } else if (formaPagamento === 2) {
+            mensagemFormaPagamento = '2 - À Vista no cartão de crédito';
+            total  = valorProduto - (valorProduto * 0.10);
+            mensagem = 'recebe 10% de desconto';
+
+      } else if (formaPagamento === 3) {
+            mensagemFormaPagamento = '3 - Parcelado no cartão em duas vezes';
+            total = valorProduto;
+            mensagem = 'parcelado no cartão em 2x sem juros';
+
+      }
+      res.render('pagamento', {
+            valorProduto,
+            mensagemFormaPagamento,
+            total,
+            mensagem
+      })  
 });
 
 app.listen(8081, () =>

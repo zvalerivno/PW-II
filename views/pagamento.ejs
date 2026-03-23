@@ -4,8 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pagamento</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styleCalculos.css"> 
 </head>
 <body>
-    
+    <div class="box-calculos   ">
+
+        <div class="header-box">
+            <h1>Forma de pagamento</h1>
+            <p>Valor final do produto, de acordo com a forma de pagamento</p>
+        </div>
+
+        <div class="content">
+
+            <div class="info">
+                <h2>Valor do Produto:</h2>
+                <p>R$<%= valorProduto %></p>
+            </div>
+
+            <div class="info">
+                <h2>Forma de pagamento:</h2>
+                <p><%= mensagemFormaPagamento %></p>
+            </div>
+
+            <div class="info">
+                <h2>Valor final do produto:</h2>
+                <p>R$<%= total%>, <%= mensagem%></p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <button><a href="/">Voltar</a></button>
+        </div>
+
+    </div>
 </body>
 </html>
