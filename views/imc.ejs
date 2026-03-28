@@ -15,24 +15,36 @@
             <p>Índice de Massa Corporal</p>
         </div>
 
-        <div class="content">
+        <form class="form-input" action="/imc" method="POST">
+            <label>Peso(kg)</label>
+            <input type="number" name="peso" step="0.1" required>
 
-            <div class="info">
-                <h2>Seu IMC:</h2>
-                <p><%= imc %></p>
+            <label>Altura(m)</label>
+            <input type="number" name="altura" step="0.01" required>
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <% if (typeof imc !== 'undefined') { %>
+            <div class="content">
+
+                <div class="info">
+                    <h2>Seu IMC:</h2>
+                    <p><%= imc %></p>
+                </div>
+
+                <div class="info">
+                    <h2>Condição:</h2>
+                    <p><%= condicao %></p>
+                </div>
+
             </div>
 
-            <div class="info">
-                <h2>Condição:</h2>
-                <p><%= condicao %></p>
+            <div class="footer">
+                <button><a href="/">Voltar</a></button>
             </div>
 
-        </div>
-
-        <div class="footer">
-            <button><a href="/">Voltar</a></button>
-        </div>
-
+        <% } %>
     </div>
 </body>
 </html>

@@ -27,6 +27,131 @@
     color: #444;
 }
 
+.form-input {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-input input {
+    border: none;
+    outline: none;
+    background: white;
+    width: 495px;
+    height: 50px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color: #222;
+    font-weight: bold;
+}
+
+.form-input label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.1rem;
+    color: rgb(27, 160, 255);
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+
+.form-input button {
+    height: 40px;
+    width: 200px;
+    margin: 0 auto;
+    border: none;
+    margin-top: 20px;
+    background: rgb(27, 160, 255);
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    color: white;
+}
+
+.form-input-media {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-superior {
+    display: grid;
+}
+
+.input-superior input {
+    border: none;
+    outline: none;
+    background: white;
+    width: 495px;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    color: #222;
+    font-weight: bold;
+}
+
+.input-superior label {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.1rem;
+    color: rgb(27, 160, 255);
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+.input-meio, .input-inferior {
+    display: flex;
+    gap: 12px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+
+.field input {
+    border: none;
+    outline: none;
+    background: white;
+    width: 235px;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color: #222;
+    font-weight: bold;
+}
+
+.field label {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.1rem;
+    color: rgb(27, 160, 255);
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+.footer-input {
+    margin: 0 auto;
+}
+
+.footer-input button {
+    height: 40px;
+    width: 200px;
+    border: none;
+    margin-top: 20px;
+    background: rgb(27, 160, 255);
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    color: white;
+}
 .content {
     display: flex;
     flex-direction: column;
@@ -67,7 +192,7 @@
     height: 40px;
     width: 200px;
     border: none;
-    margin-top: 30px;
+    margin-top: 20px;
     background: rgb(27, 160, 255);
     border-radius: 5px;
 }

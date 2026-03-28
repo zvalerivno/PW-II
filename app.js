@@ -2,6 +2,8 @@ const express = require('express');
 
 const app = express();
 
+app.use(express.urlencoded({ extended: true}));
+
 app.use(express.static('public'));
 
 app.set('view engine', 'ejs');
@@ -15,18 +17,28 @@ app.get("/", function(req,res){
 // Página Reajuste
 
 app.get("/reajuste", function(req,res){
-      let valor = 1500
-      let reajuste = (10/100)*500 + valor;
-      res.render('reajuste', {
-            valor,reajuste
-      })  
+      res.render('reajuste',{})  
+});
+
+app.post("/reajuste" , function(req,res){
+      let valor = parseFloat(req.body.valor);
+      let reajuste = (10/100)*valor + valor;
+
+      res.render ('reajuste', {
+            valor, 
+            reajuste
+      });
 });
 
 // Pagína Imc 
 
 app.get("/imc", function(req,res){
-      let peso = 100;
-      let altura = 1.80;
+      res.render('imc', {})
+});
+
+app.post("/imc", function(req,res){
+      let peso = parseFloat(req.body.peso);
+      let altura = parseFloat(req.body.altura);
       let imc =  peso / (altura * altura);
 
       let condicao = ''
@@ -65,11 +77,15 @@ app.get("/imc", function(req,res){
 // Pagína Media Aluno
 
 app.get("/media", function(req,res){
-      let nomeAluno = 'Matheus';
-      let n1 = 10;
-      let n2 = 7;
-      let n3 = 10;
-      let n4 = 9;
+      res.render('media', {})
+});
+
+app.post("/media", function(req,res){
+      let nomeAluno = req.body.nomeAluno;
+      let n1 = parseFloat(req.body.n1);
+      let n2 = parseFloat(req.body.n2);
+      let n3 = parseFloat(req.body.n3);
+      let n4 = parseFloat(req.body.n4);
       let media = (n1 + n2 + n3 + n4) / 4;
       let condicaoAluno
 
@@ -83,15 +99,18 @@ app.get("/media", function(req,res){
       }
 
       res.render('media', {
-          nomeAluno, condicaoAluno  
+          nomeAluno, 
+          media,
+          condicaoAluno  
       })  
+
 });
 
 // Pagína Forma de Pagamento
 
 app.get("/pagamento", function(req,res){
       let valorProduto = 1599.99;
-      let formaPagamento = 2;
+      let formaPagamento = 4;
       let total= valorProduto;
       let mensagemFormaPagamento = '';
       let mensagem = '';
@@ -111,6 +130,10 @@ app.get("/pagamento", function(req,res){
             total = valorProduto;
             mensagem = 'parcelado no cartão em 2x sem juros';
 
+      } else {
+            mensagemFormaPagamento = 'Essa Forma de pagamento não existe!';
+            total = valorProduto;
+            mensagem = 'sem forma de pagamento';
       }
       res.render('pagamento', {
             valorProduto,

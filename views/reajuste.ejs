@@ -14,25 +14,33 @@
             <h1>Cálculo do Reajuste</h1>
             <p>reajuste 10% sobre um valor</p>
         </div>
+ 
+        <form class="form-input" action="/reajuste" method="POST">
+            <label>Valor:</label>
+            <input type="number"  name="valor" step="0.1" required>
+            <button type="submit">Calcular</button>
+        </form>
+        
+        <% if (typeof reajuste !== 'undefined') { %>
+            
+            <div class="content">
 
-        <div class="content">
+                <div class="info">
+                    <h2>Valor original:</h2>
+                    <p><%= valor %></p>
+                </div>
 
-            <div class="info">
-                <h2>Valor original:</h2>
-                <p><%= valor %></p>
+                <div class="info">
+                    <h2>Reajuste:</h2>
+                    <p><%= reajuste %></p>
+                </div>
+
             </div>
 
-            <div class="info">
-                <h2>Reajuste:</h2>
-                <p><%= reajuste %></p>
+            <div class="footer">
+                <button><a href="/">Voltar</a></button>
             </div>
-
-        </div>
-
-        <div class="footer">
-            <button><a href="/">Voltar</a></button>
-        </div>
-
-    </div>
+            
+       <% } %>
 </body>
 </html>
